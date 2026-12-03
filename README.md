@@ -68,9 +68,9 @@ The lab explores:
 
 **Focus:** Security Monitoring · SIEM · Sysmon · SPL · KQL · MITRE ATT&CK
 
-### Detection Engineering
+### SOC Investigation Lab
 
-[**Detection Engineering Lab**](https://github.com/Ajay-2266/Detection_Engineering_Lab)
+[**SOC_Investigation Lab**](https://github.com/Ajay-2266/SOC_Investigation_Lab)
 
 A developing project focused on creating and validating security detections against controlled attack simulations.
 
